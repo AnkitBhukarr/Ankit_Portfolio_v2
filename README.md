@@ -2,7 +2,7 @@
 
 The second version of my personal portfolio: an editorial, dark redesign built with **React**, **Framer Motion** and a hand-written **WebGL2** point-cloud portrait.
 
-🌐 **Current live site:** [ankitbhukar-portfolio.netlify.app](https://ankitbhukar-portfolio.netlify.app)
+🌐 **Live site:** [ankit-portfolio-v2.vercel.app](https://ankit-portfolio-v2.vercel.app)
 
 ---
 
@@ -30,7 +30,7 @@ The second version of my personal portfolio: an editorial, dark redesign built w
 | **Build Tool**      | Vite                                        |
 | **Contact Form**    | EmailJS                                     |
 | **Portrait data**   | Python (Pillow, NumPy, SciPy, scikit-learn) |
-| **Deployment**      | Netlify                                     |
+| **Deployment**      | Vercel                                      |
 
 ---
 
@@ -76,10 +76,11 @@ To use a different photo, replace `scripts/portrait-source.jpg`, retrace the out
 
 ## 🌟 Deployment
 
-Set up for **Netlify**: build command `npm run build`, publish directory `dist`.
+Deployed on **Vercel** (Vite preset: build command `npm run build`, output directory `dist`).
+Every push to the `main` branch triggers an automatic rebuild and deployment.
 
-* The EmailJS keys (`VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID`, `VITE_EMAILJS_PUBLIC_KEY`) go in **Netlify → Site configuration → Environment variables**, not in the repo.
-* `public/_redirects` sends every route to `index.html`, so pages like `/about` work when opened directly or refreshed.
+* The EmailJS keys (`VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID`, `VITE_EMAILJS_PUBLIC_KEY`) go in **Vercel → Project → Settings → Environment Variables**, not in the repo. Redeploy after adding them.
+* `vercel.json` sends every route to `index.html`, so pages like `/about` work when opened directly or refreshed.
 
 ---
 
